@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">YatraCare</string>
+    
+    <!-- Header -->
+    <string name="header_title">Your Journey, Our Priority</string>
+    <string name="header_description">Header background image</string>
+    
+    <!-- Dashboard Cards -->
+    <string name="navigate">Navigate</string>
+    <string name="contacts">Contacts</string>
+    <string name="hospitals">Hospitals</string>
+    <string name="first_aid">First Aid</string>
+    
+    <!-- Footer Buttons -->
+    <string name="start_safety_monitor">Start Safety Monitor</string>
+    <string name="stop_safety_monitor">Stop Safety Monitor</string>
+    <string name="need_help">Need Help?</string>
+    
+    <!-- First Aid Dialog -->
+    <string name="first_aid_title">First Aid Tips</string>
+    <string name="first_aid_tip_1">• Check for danger before approaching</string>
+    <string name="first_aid_tip_2">• Call emergency services (112)</string>
+    <string name="first_aid_tip_3">• Check for breathing and pulse</string>
+    <string name="first_aid_tip_4">• Apply pressure to stop bleeding</string>
+    <string name="first_aid_tip_5">• Keep the person warm and calm</string>
+    <string name="first_aid_tip_6">• Do not move if spinal injury suspected</string>
+    <string name="close">Close</string>
+    
+    <!-- Safety Check Dialog -->
+    <string name="safety_check_title">Are You Safe?</string>
+    <string name="safety_check_message">A crash has been detected. Please confirm if you are safe.</string>
+    <string name="im_safe">I\'m Safe</string>
+    <string name="sending_help">Sending Help…</string>
+    
+    <!-- Service Bottom Sheet -->
+    <string name="select_service">Select Service</string>
+    <string name="service_puncture">Puncture Repair</string>
+    <string name="service_mechanic">Mechanic</string>
+    <string name="service_fuel">Fuel Delivery</string>
+    <string name="service_tire">New Tire</string>
+    <string name="book_now">Book Now</string>
+    <string name="price_format">₹%d</string>
+    <string name="base_price">Base: ₹%d</string>
+    <string name="distance_charge">Distance: ₹%d</string>
+    <string name="total_price">Total: ₹%d</string>
+    
+    <!-- Mechanic Found Dialog -->
+    <string name="mechanic_found_title">Mechanic Found!</string>
+    <string name="mechanic_name">Raju Repair Center</string>
+    <string name="mechanic_vehicle">Bike No: UP-32-AB-5555</string>
+    <string name="mechanic_otp">OTP: 4921</string>
+    <string name="mechanic_arriving">Arriving in 15 minutes</string>
+    <string name="ok">OK</string>
+    
+    <!-- Service Messages -->
+    <string name="connecting_garages">Connecting to nearby garages…</string>
+    <string name="searching">Searching…</string>
+    
+    <!-- Tire Options -->
+    <string name="tire_mrf">MRF - ₹1200</string>
+    <string name="tire_ceat">CEAT - ₹1100</string>
+    <string name="tire_fitting">Fitting Charge: ₹100</string>
+    
+    <!-- Emergency -->
+    <string name="emergency_sms_sent">Emergency SMS sent</string>
+    <string name="alarm_stopped">Alarm stopped</string>
+    
+    <!-- Permissions -->
+    <string name="permissions_required">Permissions required for safety features</string>
+    <string name="safety_started">Safety monitoring started</string>
+    <string name="safety_stopped">Safety monitoring stopped</string>
+</resources>
